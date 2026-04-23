@@ -1,0 +1,24 @@
+[package]
+name = "emojis-menu"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["Jonathan A. McCormick, Jr."]
+description = "A fast, keyboard-driven emoji picker for the Linux command line."
+license = "MIT"
+readme = "README.md"
+
+[[bin]]
+name = "emoji"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+arboard = "3"
+crossterm = "0.28"
+directories = "5"
+emojis = "0.6"
+fuzzy-matcher = "0.3"
+ratatui = "0.29"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
